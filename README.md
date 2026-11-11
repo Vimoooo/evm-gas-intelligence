@@ -17,7 +17,7 @@ TRANSACTIONS = {
 }
 
 def get_gas_prices():
-    latest = w3.eth.get_block("latest")
+    latest = w3.eth.get_block("")
 
     base_fee = latest.get("baseFeePerGas", 0)
 
