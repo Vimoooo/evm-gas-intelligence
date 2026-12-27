@@ -55,7 +55,7 @@ def analyze_gas():
 
     average = statistics.mean(samples)
     median = statistics.median(samples)
-    minimum = min()
+    minimum = min(samples)
     maximum = max(samples)
 
     print("\n========== GAS INTELLIGENCE ==========")
