@@ -1,6 +1,6 @@
 import os
 import statistics
- web3 import Web3
+from web3 import Web3
 
 RPC_URL = os.getenv(
     "RPC_URL",
